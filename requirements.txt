@@ -1,0 +1,15 @@
+# Standard library only - no external dependencies required
+# The winui3-i18n package uses only Python standard library modules:
+# - xml.etree.ElementTree
+# - os
+# - argparse
+# - sys
+# - csv
+# - json
+# - glob
+# - pathlib
+# - typing
+# - datetime
+# - re
+# - hashlib
+# - shutil

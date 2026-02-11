@@ -1,0 +1,13 @@
+include README.md
+include LICENSE
+include requirements.txt
+include MANIFEST.in
+
+# Include documentation
+recursive-include references *.md
+
+# Include sample resources
+recursive-include assets/sample-resources *.resw *.csv
+
+# Include script files
+recursive-include winui3_i18n *.py
